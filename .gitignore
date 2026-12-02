@@ -30,3 +30,7 @@ launcher/local.properties
 *.class
 .idea/
 *.iml
+
+# build artifacts and caches
+target/
+node_modules/
